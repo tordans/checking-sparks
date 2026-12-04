@@ -157,6 +157,11 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 1
+    ignore:
+      # Production (all-inkl) runs PHP 8.5; tests must run on the production version.
+      - dependency-name: php
+        versions:
+          - '>=8.6'
     groups:
       docker-bases:
         patterns:
