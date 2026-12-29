@@ -2,7 +2,7 @@ private/
 node_modules/
 dist/
 .DS_Store
-.tsbuildinfo-app
+*.tsbuildinfo
 *.local
 /deploy-out/
 /deploy-index/

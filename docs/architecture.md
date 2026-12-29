@@ -237,6 +237,6 @@ replaces the unsent ones, so booking a date stops the booking reminders.
 ## Tooling
 
 Same as `../vacation-planner`: Bun, Vite, React 19 (+ React Compiler), TanStack Router, Zod 4,
-date-fns 4, Tailwind 4, oxlint, oxfmt, Knip, Vitest, TypeScript 7. Scripts `check`, `check-ci`. CI runs `bun run check-ci` (`.github/workflows/ci.yml`; `deploy.yml` calls it before uploading).
+date-fns 4, Tailwind 4, `bun lint`, `bun fmt`, `bun check`, `bun test`, Knip. Scripts `check`, `check-ci`. CI runs `bun run check-ci` (`.github/workflows/ci.yml`; `deploy.yml` calls it before uploading).
 PHP: tests run via the `api/Dockerfile.test` image locally (`bun run test-php`) and
 `shivammathur/setup-php` in CI.

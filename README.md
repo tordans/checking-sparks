@@ -69,12 +69,12 @@ local-only mode: the data stays in the browser.
 | `bun run dev`            | Vite dev server on port 5180                                 |
 | `bun run build`          | Production build into `dist/`                                |
 | `bun run preview`        | Serve the production build locally                           |
-| `bun run type-check`     | TypeScript check (`tsc -p tsconfig.app.json`)                |
-| `bun run lint`           | oxlint with auto-fix                                         |
-| `bun run lint-check`     | oxlint without fixing (CI)                                   |
-| `bun run format`         | oxfmt, writes files                                          |
-| `bun run format-check`   | oxfmt, checks only (CI)                                      |
-| `bun run test-run`       | Vitest, single run                                           |
+| `bun run type-check`     | TypeScript check (`bun check`)                               |
+| `bun run lint`           | `bun lint` with auto-fix                                     |
+| `bun run lint-check`     | `bun lint` without fixing (CI)                               |
+| `bun run format`         | `bun fmt`, writes files                                      |
+| `bun run format-check`   | `bun fmt`, checks only (CI)                                  |
+| `bun run test-run`       | Unit tests (`bun test`), single run                          |
 | `bun run test-php`       | PHPUnit suite of `api/` in Docker (not part of `check`)      |
 | `bun run knip`           | Unused files, exports and dependencies, strict               |
 | `bun run knip-warn`      | Same as `knip`, but only warns                               |

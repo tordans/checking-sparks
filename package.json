@@ -8,12 +8,12 @@
     "dev": "FORCE_COLOR=1 bun --bun vite",
     "build": "bun --bun vite build",
     "preview": "FORCE_COLOR=1 bun --bun vite preview",
-    "type-check": "tsc --noEmit -p tsconfig.app.json",
-    "lint": "oxlint --fix --fix-dangerously --deny-warnings -c oxlint.config.mjs .",
-    "lint-check": "oxlint --deny-warnings -c oxlint.config.mjs .",
-    "format": "oxfmt --write -c oxfmt.config.mjs .",
-    "format-check": "oxfmt --check -c oxfmt.config.mjs .",
-    "test-run": "vitest run --passWithNoTests",
+    "type-check": "bun check --no-script",
+    "lint": "bun lint --no-script --fix --fix-dangerously --deny-warnings .",
+    "lint-check": "bun lint --no-script --deny-warnings .",
+    "format": "bun fmt .",
+    "format-check": "bun fmt --check .",
+    "test-run": "bun test --isolate",
     "test-php": "docker build -q -t checking-sparks-api-test -f api/Dockerfile.test api && docker run --rm -v \"$PWD/api\":/app -w /app checking-sparks-api-test sh -c 'composer install --no-interaction --quiet && vendor/bin/phpunit'",
     "knip": "KNIP_STRICT=1 knip --config knip.config.mjs",
     "knip-warn": "knip --config knip.config.mjs || true",
@@ -41,17 +41,13 @@
     "@vitejs/plugin-react": "^6.3.0",
     "browserslist": "^4.28.8",
     "browserslist-to-esbuild": "^2.1.1",
-    "bun-types": "^1.4.5",
+    "bun-types": "1.5.0",
     "eslint-plugin-compat": "^7.0.2",
     "knip": "^6.49.0",
     "oxc-transform-react": "^0.152.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2009",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
-    "vitest": "^4.1.11"
+    "vite": "^8.4.0"
   },
   "optionalDependencies": {
     "@typescript/typescript-darwin-arm64": "7.0.2",
@@ -64,6 +60,9 @@
     "not op_mini all",
     "not kaios > 0"
   ],
+  "engines": {
+    "bun": ">=1.5.0"
+  },
   "trustedDependencies": [
     "eslint-plugin-compat"
   ]
