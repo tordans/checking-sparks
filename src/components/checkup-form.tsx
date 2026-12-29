@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { fromFormValues, MONTH_NAMES } from '@/lib/checkup-form'
 import type { CheckupFields, CheckupFormErrors, CheckupFormValues } from '@/lib/checkup-form'
 import { Button } from './catalyst/button'
-import { CheckboxField, Checkbox } from './catalyst/checkbox'
+import { Checkbox, CheckboxField } from './catalyst/checkbox'
 import {
   Description,
   ErrorMessage,
